@@ -1,0 +1,278 @@
+2026-05-21T08:56:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T08:57:04+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\bee78d9c-635d-48e1-a0ab-fac37d11f407\mi_denis_467.py
+2026-05-21T08:57:11+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:05:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:05:54+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\a4205584-c05e-4540-99c1-0e092e6eca8a\mi_denis_467.py
+2026-05-21T09:06:00+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:07:24+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:07:27+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\1f2b90d7-b4c9-4eaf-83ed-c774c2a89d7e\mi_denis_467.py
+2026-05-21T09:07:45+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:07:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:08:02+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\7c85f0f0-1767-4a62-a0d3-ecdb2c2b9ccc\mi_denis_467.py
+2026-05-21T09:08:02+0300 INFO: None
+2026-05-21T09:08:02+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:36:01+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:36:03+0300 Окно выполнения: Процесс 1: ERROR:  ["stderr:","  File \"C:\\Users\\Артём\\OneDrive\\Рабочий стол\\Учёба\\6 семестр\\ПКС\\14\\PR14_Dmitriev_ RPA_OCR_p2_var9\\resource\\73e8ceb5-6f4b-47fe-9319-8f5d865518a2\\mi_denis_467.py\", line 296\r\n    zip_file_folder.zip_file_folder((f\"{extracted_folder_path}\\{archive_name}\"),(f\"errors_folder_path}\\{archive_name}.zip\"),block_text=\"Архивировать файлы\",window_log=True, current_language=\"ru\")\r\n                                                                                                                          ^\r\nSyntaxError: f-string: single '}' is not allowed\r\n"]
+2026-05-21T09:36:07+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:36:14+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:36:17+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\71433b54-bf37-4ed0-a2c7-498305a9171d\mi_denis_467.py
+2026-05-21T09:36:17+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\71433b54-bf37-4ed0-a2c7-498305a9171d\mi_denis_467.py Ошибка: name 'extracted_folder_path' is not defined
+2026-05-21T09:36:17+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'extracted_folder_path' is not defined"]
+2026-05-21T09:36:21+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:36:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:36:58+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\a647a153-caba-4168-b2e8-2dc950e7c44f\mi_denis_467.py
+2026-05-21T09:36:58+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\a647a153-caba-4168-b2e8-2dc950e7c44f\mi_denis_467.py Ошибка: name 'extracted_folder_path' is not defined
+2026-05-21T09:36:58+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'extracted_folder_path' is not defined"]
+2026-05-21T09:37:00+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:37:15+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:37:18+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\3aeb375e-5f79-4004-a0cd-c15bc1253a58\mi_denis_467.py
+2026-05-21T09:37:18+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\3aeb375e-5f79-4004-a0cd-c15bc1253a58\mi_denis_467.py Ошибка: name 'extracted_folder_path' is not defined
+2026-05-21T09:37:18+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'extracted_folder_path' is not defined"]
+2026-05-21T09:37:35+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:40:48+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:40:51+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\2d4211f7-1a12-46f8-9aac-6d922a2a3c7e\mi_denis_467.py
+2026-05-21T09:40:52+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\2d4211f7-1a12-46f8-9aac-6d922a2a3c7e\mi_denis_467.py Ошибка: name 'extracted_folder_path' is not defined
+2026-05-21T09:40:52+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'extracted_folder_path' is not defined"]
+2026-05-21T09:40:58+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:41:12+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:41:15+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\dd4634ec-a5bc-4c0a-be36-a6220bf7ba57\mi_denis_467.py
+2026-05-21T09:41:15+0300 INFO: None
+2026-05-21T09:41:15+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:42:23+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:42:26+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\b062bec4-8a0c-4762-9461-41951e0f1825\mi_denis_467.py
+2026-05-21T09:42:26+0300 INFO: None
+2026-05-21T09:42:27+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:43:28+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:43:31+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\e581bf4b-3c40-47b5-9fb9-873e57fd4272\mi_denis_467.py
+2026-05-21T09:43:37+0300 INFO: None
+2026-05-21T09:43:37+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:43:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:43:52+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\c72926e3-072c-46f3-a97a-d96fcccd5235\mi_denis_467.py
+2026-05-21T09:44:22+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:44:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:44:29+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\e32de20c-afd4-4db6-b5ff-329ffae23680\mi_denis_467.py
+2026-05-21T09:44:37+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:44:54+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:44:57+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\f9bc8ba6-2ed9-4130-b8e1-a1d1c5154281\mi_denis_467.py
+2026-05-21T09:45:03+0300 INFO: None
+2026-05-21T09:45:04+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:50:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:50:42+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\5c749159-77ad-4fd0-ab99-ba42fe0e4efb\mi_denis_467.py
+2026-05-21T09:50:51+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:51:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:51:42+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\c83130f1-a9ba-4be8-b936-039feebd14e1\mi_denis_467.py
+2026-05-21T09:52:03+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:52:18+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:52:21+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\53192aa4-e2b1-499b-b6aa-701351881902\mi_denis_467.py
+2026-05-21T09:52:40+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:53:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:53:59+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\72a56121-156a-4fa7-9993-4ed71c0259a8\mi_denis_467.py
+2026-05-21T09:54:19+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:54:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:54:45+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\83451130-d661-407c-bd65-d9091d7479cc\mi_denis_467.py
+2026-05-21T09:54:55+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:57:07+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:57:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:57:10+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\b08232a4-e66f-4193-92e1-522b6713692f\mi_denis_467.py
+2026-05-21T09:57:10+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\b08232a4-e66f-4193-92e1-522b6713692f\mi_denis_467.py Ошибка: list index out of range
+2026-05-21T09:57:10+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-21T09:57:11+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\bca0446f-8a07-4e8d-81d6-015c87e49b6d\mi_denis_467.py
+2026-05-21T09:57:11+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\bca0446f-8a07-4e8d-81d6-015c87e49b6d\mi_denis_467.py Ошибка: list index out of range
+2026-05-21T09:57:11+0300 Окно выполнения: Процесс 1: ERROR:  ["list index out of range"]
+2026-05-21T09:57:17+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:57:19+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:57:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:57:42+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\3fb02962-edc1-4231-a81b-002ee0bb7836\mi_denis_467.py
+2026-05-21T09:57:47+0300 INFO: None
+2026-05-21T09:57:47+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:57:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T09:58:02+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\f82b65f0-9e72-47e1-956b-ce84e3ed5938\mi_denis_467.py
+2026-05-21T09:58:12+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:00:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:00:09+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\c4b878d7-b0ea-4791-a7cb-1d3c452a58c6\mi_denis_467.py
+2026-05-21T10:00:09+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\c4b878d7-b0ea-4791-a7cb-1d3c452a58c6\mi_denis_467.py Ошибка: 'Фамилия'
+2026-05-21T10:00:09+0300 Окно выполнения: Процесс 1: ERROR:  ["'Фамилия'"]
+2026-05-21T10:00:15+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:00:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:00:38+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\9c0b3ce9-b2c3-418c-a022-5f9c1c457696\mi_denis_467.py
+2026-05-21T10:01:08+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:01:20+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:01:23+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\d21e2ff6-64af-4d8c-81b0-ecbf1f5613dc\mi_denis_467.py
+2026-05-21T10:01:35+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\d21e2ff6-64af-4d8c-81b0-ecbf1f5613dc\mi_denis_467.py Ошибка: 'Отчество'
+2026-05-21T10:01:36+0300 Окно выполнения: Процесс 1: ERROR:  ["'Отчество'"]
+2026-05-21T10:01:40+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:01:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:01:52+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\501f9b70-9d9d-49df-8c97-dc608fdf8820\mi_denis_467.py
+2026-05-21T10:01:59+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\501f9b70-9d9d-49df-8c97-dc608fdf8820\mi_denis_467.py Ошибка: 'Отчество'
+2026-05-21T10:01:59+0300 Окно выполнения: Процесс 1: ERROR:  ["'Отчество'"]
+2026-05-21T10:02:00+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:02:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:02:14+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\a17de75e-2f7f-407d-b103-101cd157687e\mi_denis_467.py
+2026-05-21T10:02:20+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:02:28+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:02:31+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\bc9ebd3f-b8e7-42c5-a450-bf9534e7539c\mi_denis_467.py
+2026-05-21T10:02:41+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:04:39+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:04:42+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\38ce0219-6549-4c49-ba29-14a343742faf\mi_denis_467.py
+2026-05-21T10:04:42+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\38ce0219-6549-4c49-ba29-14a343742faf\mi_denis_467.py Ошибка: 'СНИЛС'
+2026-05-21T10:04:42+0300 Окно выполнения: Процесс 1: ERROR:  ["'СНИЛС'"]
+2026-05-21T10:04:45+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:05:12+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:05:15+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\325a111c-703f-4e35-82ef-fa99e1c5d49a\mi_denis_467.py
+2026-05-21T10:05:36+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\325a111c-703f-4e35-82ef-fa99e1c5d49a\mi_denis_467.py Ошибка: 'СНИЛС'
+2026-05-21T10:05:37+0300 Окно выполнения: Процесс 1: ERROR:  ["'СНИЛС'"]
+2026-05-21T10:05:39+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:05:48+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:05:51+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\7bfc24a2-06eb-4a03-bbcd-43b13c0d8a43\mi_denis_467.py
+2026-05-21T10:05:54+0300 INFO: None
+2026-05-21T10:05:54+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:08:21+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:08:24+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\22aa77ee-0058-4557-86a5-72099f1a0df5\mi_denis_467.py
+2026-05-21T10:09:25+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:10:23+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:10:26+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\1c38580d-ac1a-4119-a75c-fc5a6d183cca\mi_denis_467.py
+2026-05-21T10:12:13+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:21:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:22:00+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\36ca7407-4d7a-4702-a101-4e5e3ff0c926\mi_denis_467.py
+2026-05-21T10:22:00+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\36ca7407-4d7a-4702-a101-4e5e3ff0c926\mi_denis_467.py Ошибка: name 'text' is not defined
+2026-05-21T10:22:00+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'text' is not defined"]
+2026-05-21T10:22:02+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:22:34+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:22:37+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\cb0e59ed-cbd8-4334-8723-60a700e46f22\mi_denis_467.py
+2026-05-21T10:22:51+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:23:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:23:08+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\6f7929a7-0d55-415b-8b7f-acd52ea1c165\mi_denis_467.py
+2026-05-21T10:23:08+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\6f7929a7-0d55-415b-8b7f-acd52ea1c165\mi_denis_467.py Ошибка: cannot access local variable 'snils' where it is not associated with a value
+2026-05-21T10:23:08+0300 Окно выполнения: Процесс 1: ERROR:  ["cannot access local variable 'snils' where it is not associated with a value"]
+2026-05-21T10:23:09+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:23:31+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:23:34+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\fbf3bc95-1c55-40d2-9e44-4aaf0895dc86\mi_denis_467.py
+2026-05-21T10:23:49+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:24:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:24:11+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\6e80d950-bdb1-49dc-ab7e-23ffaa22fd03\mi_denis_467.py
+2026-05-21T10:24:16+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\6e80d950-bdb1-49dc-ab7e-23ffaa22fd03\mi_denis_467.py Ошибка: must be str, not int
+2026-05-21T10:24:16+0300 Окно выполнения: Процесс 1: ERROR:  ["must be str, not int"]
+2026-05-21T10:24:19+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:26:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:27:02+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\bfa26356-8041-4132-bb8c-357e1c4752db\mi_denis_467.py
+2026-05-21T10:27:14+0300 INFO: None
+2026-05-21T10:27:15+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:27:38+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:27:41+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\c4d25775-6b49-4a94-ab73-42c91e313e8e\mi_denis_467.py
+2026-05-21T10:27:56+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:39:15+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:39:18+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\2e9ee1dc-9081-4329-a942-c21ecdf0f691\mi_denis_467.py
+2026-05-21T10:39:18+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\2e9ee1dc-9081-4329-a942-c21ecdf0f691\mi_denis_467.py Ошибка: unsupported operand type(s) for -: 'str' and 'int'
+2026-05-21T10:39:19+0300 Окно выполнения: Процесс 1: ERROR:  ["unsupported operand type(s) for -: 'str' and 'int'"]
+2026-05-21T10:39:28+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:41:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:42:03+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\6a203269-90af-447e-a788-ae16a018e612\mi_denis_467.py
+2026-05-21T10:42:08+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:42:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:43:00+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\2a6c67ba-4003-4686-a3e1-e00814f46d89\mi_denis_467.py
+2026-05-21T10:43:23+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:44:04+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:44:07+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\05e31097-be0e-4c16-9471-f4b8446a9aa9\mi_denis_467.py
+2026-05-21T10:44:19+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:44:52+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:44:56+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\6c290a71-a71c-44d0-b88a-dad90fc60ab4\mi_denis_467.py
+2026-05-21T10:45:38+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:45:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:46:00+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\74f6634a-c513-4eb6-b5b8-40e09dc226ee\mi_denis_467.py
+2026-05-21T10:46:08+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:47:17+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:47:20+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\883f4f2e-ff64-4c61-9f80-e2db433ce7d1\mi_denis_467.py
+2026-05-21T10:47:32+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:47:46+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:47:48+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\5482682a-966c-4963-8e16-9feb4ed04dd1\mi_denis_467.py
+2026-05-21T10:47:55+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:47:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:48:02+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\86dcc07e-2e63-4003-915c-cf2423ef5b7b\mi_denis_467.py
+2026-05-21T10:48:04+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\86dcc07e-2e63-4003-915c-cf2423ef5b7b\mi_denis_467.py Ошибка: '>' not supported between instances of 'str' and 'int'
+2026-05-21T10:48:04+0300 Окно выполнения: Процесс 1: ERROR:  ["'>' not supported between instances of 'str' and 'int'"]
+2026-05-21T10:48:08+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:48:50+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:48:53+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\bdf6f5d0-5a98-46a0-8a9e-39a6771b50d2\mi_denis_467.py
+2026-05-21T10:49:02+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:54:51+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:54:54+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:55:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T10:55:45+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\fda2fb2c-323b-41a7-b286-9b9523a3493b\mi_denis_467.py
+2026-05-21T10:55:56+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:00:58+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:01:01+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\16eef4d2-1c3e-49b5-ad18-176ddbb3a0b5\mi_denis_467.py
+2026-05-21T11:01:10+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:01:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:01:38+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\99a5fdc4-78bf-4617-bfb5-6c6b1f069abe\mi_denis_467.py
+2026-05-21T11:01:51+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:02:02+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:02:06+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\9374cdc1-e6ea-4441-a749-be2fd89d9717\mi_denis_467.py
+2026-05-21T11:02:10+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:04:42+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:04:44+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:04:45+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\3b43f88b-5d17-4742-af92-27f9d1a8d5cd\mi_denis_467.py
+2026-05-21T11:04:46+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\d4ee49bb-1ef7-40ba-a10a-ccc833c2b740\mi_denis_467.py
+2026-05-21T11:04:49+0300 INFO: None
+2026-05-21T11:04:50+0300 INFO: None
+2026-05-21T11:04:50+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:04:51+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:04:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:04:59+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\8c649e98-f303-4f9a-b1ff-7a667789efcd\mi_denis_467.py
+2026-05-21T11:05:02+0300 INFO: None
+2026-05-21T11:05:02+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:05:23+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:05:25+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\3e4b4cd1-138d-4e87-af74-8a5753ea6238\mi_denis_467.py
+2026-05-21T11:05:41+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:08:09+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:08:11+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\a0c7128c-c871-4046-afcf-c850cc73b4ba\mi_denis_467.py
+2026-05-21T11:08:17+0300 INFO: None
+2026-05-21T11:08:17+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:09:29+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:09:53+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\ab3cd2d8-2817-4d53-b4a2-0ebf9b774106\mi_denis_467.py
+2026-05-21T11:09:54+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\ab3cd2d8-2817-4d53-b4a2-0ebf9b774106\mi_denis_467.py Ошибка: [Errno 2] No such file or directory: 'C:\\Reports\\verification.xlsx'
+2026-05-21T11:09:54+0300 Окно выполнения: Процесс 1: ERROR:  ["[Errno 2] No such file or directory: 'C:\\\\Reports\\\\verification.xlsx'"]
+2026-05-21T11:09:54+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:09:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:10:05+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\389fd050-c2de-4618-b5fc-9759f2b4981f\mi_denis_467.py
+2026-05-21T11:10:05+0300 ERROR: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\389fd050-c2de-4618-b5fc-9759f2b4981f\mi_denis_467.py Ошибка: [Errno 2] No such file or directory: 'C:\\Reports\\verification.xlsx'
+2026-05-21T11:10:05+0300 Окно выполнения: Процесс 1: ERROR:  ["[Errno 2] No such file or directory: 'C:\\\\Reports\\\\verification.xlsx'"]
+2026-05-21T11:10:08+0300 ERROR: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:10:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:11:03+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\d57b2ee5-722c-4cdb-b21b-bdf8d165627f\mi_denis_467.py
+2026-05-21T11:11:03+0300 INFO: None
+2026-05-21T11:11:03+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:14:10+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:14:14+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\edb0f047-0acf-4f5a-b755-a1aa154762db\mi_denis_467.py
+2026-05-21T11:14:14+0300 INFO: None
+2026-05-21T11:14:14+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:14:30+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:14:34+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\29fe06fb-b671-48cb-98e3-153a321a1464\mi_denis_467.py
+2026-05-21T11:14:34+0300 INFO: None
+2026-05-21T11:14:34+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:18:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:18:12+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\32dda49d-3906-4279-af77-50e4f488bb11\mi_denis_467.py
+2026-05-21T11:18:12+0300 INFO: None
+2026-05-21T11:18:12+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:18:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:19:03+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\d110658e-2c21-4f10-9cfb-993857736c50\mi_denis_467.py
+2026-05-21T11:19:03+0300 INFO: None
+2026-05-21T11:19:03+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:19:12+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:19:16+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\7bdaa62c-854c-4a00-bead-c24fc942c795\mi_denis_467.py
+2026-05-21T11:19:22+0300 INFO: None
+2026-05-21T11:19:23+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:20:19+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:20:23+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\13c3ffef-0dba-44b3-9da6-c0ea5796cb6e\mi_denis_467.py
+2026-05-21T11:20:23+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\13c3ffef-0dba-44b3-9da6-c0ea5796cb6e\mi_denis_467.py
+2026-05-21T11:20:23+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:21:38+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:21:42+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\e3a745bf-e20d-4135-b5f2-8f45dc1072ff\mi_denis_467.py
+2026-05-21T11:21:43+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\e3a745bf-e20d-4135-b5f2-8f45dc1072ff\mi_denis_467.py
+2026-05-21T11:21:43+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:30:20+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:30:24+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\3f815652-8746-4521-87b5-d27a2f560805\mi_denis_467.py
+2026-05-21T11:31:31+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:37:23+0300 INFO: Запуск процесса из студии разработки. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
+2026-05-21T11:37:27+0300 INFO: Старт робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\d9e4dc76-df06-4b7b-870e-48c34fc792dc\mi_denis_467.py
+2026-05-21T11:37:27+0300 INFO: Завершение работы робота: C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\resource\d9e4dc76-df06-4b7b-870e-48c34fc792dc\mi_denis_467.py
+2026-05-21T11:37:27+0300 INFO: Завершение выполнения процесса. C:\Users\Артём\OneDrive\Рабочий стол\Учёба\6 семестр\ПКС\14\PR14_Dmitriev_ RPA_OCR_p2_var9\process\Процесс 1.json
